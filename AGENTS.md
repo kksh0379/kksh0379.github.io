@@ -22,5 +22,6 @@
 - Use the manuscript to verify and refine existing claims. Do not automatically turn it into long new case studies.
 - Do not disproportionately expand 나의AAC or foreground recommendation logic design. Keep it balanced with the other existing career examples.
 - The 출입·자산 관리 service case demonstrates internal system/planning experience; do not present its screens as evidence of the current information-security or privacy-protection role.
-- AI section: focus on the author's requirements, role assignment and verification. Exclude unused Antigravity; keep hscope as a concise example, and distinguish planned MCP expansion from verified usage.
+- AI section: Figma, GA4, Slack and Jira are currently used through MCP (user-confirmed). Do not mark these as future expansion. Google Antigravity is a future addition only, not past experience. Keep hscope concise and center the author's requirements and review responsibilities.
 - Public copy must reflect a service PM's requirements, coordination and review responsibilities; avoid unnecessary developer-level implementation claims. Use the author's prevention perspective without inventing measured business results, and label social engagement separately.
+- Copy style: avoid unnecessary self-labels (such as 나의 역할 · 김상화), repeated abstract claims about 기준/연결/구조, and text explaining the page itself. Prefer plain Korean that states the actual task. Preserve factual dates, roles and evidence.

@@ -1,7 +1,7 @@
 {
   "production": "1.0",
-  "test": "2.2",
-  "next_test": "2.3",
+  "test": "2.3",
+  "next_test": "2.4",
   "baseline_defined_at": "2026-12-15",
   "baseline_commit": "20335dba82902b05ff889db2b92012b8bf905faf"
 }

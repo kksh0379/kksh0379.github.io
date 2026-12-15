@@ -277,13 +277,20 @@
     .writing-read{margin-top:18px;min-height:48px}.writing-read:focus-visible{outline:3px solid #b6dcd7;outline-offset:4px}
     #writingDialog{width:min(calc(100% - 32px),780px);max-height:88dvh;overflow-y:auto;overscroll-behavior:contain}#writingDialog .dialog-head{align-items:flex-start}#writingDialog h2{font-size:clamp(1.25rem,3.5vw,1.65rem);line-height:1.5;letter-spacing:-.035em}#writingDialog .section-kicker{margin-bottom:10px}.writing-full{font-size:1rem;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere}.writing-full>blockquote{margin:0 0 28px;padding:16px 20px;border-left:3px solid var(--blue);background:var(--mist);font-weight:750}.writing-full>p{margin:0 0 22px}.writing-comments{margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}.writing-comments h3{margin:0 0 20px;font-size:1.15rem}.writing-comment{margin:0 0 14px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--mist)}.comment-author{display:flex;align-items:center;gap:12px;margin-bottom:14px}.comment-avatar{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;overflow:hidden;border:1px solid #d4dce2;border-radius:50%;background:#edf0f3;color:#bac3cb}.comment-avatar svg{width:40px;height:40px}.comment-author h4{margin:0 0 2px;color:var(--ink);font-size:.95rem;font-weight:750}.comment-author p{margin:0;color:var(--ink-2);font-size:.8rem;line-height:1.5}.comment-reaction{margin:12px 0 0;color:var(--ink-2);font-size:.78rem}.writing-comment blockquote{margin:0;font-size:.95rem;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
     @media(max-width:680px){#writingDialog .dialog-head{gap:12px}#writingDialog .close-btn{width:44px;height:44px}.writing-full{line-height:1.9}.writing-comment{padding:18px}.writing-comment blockquote{font-size:1rem}}
+    /* v2.5: scannable, regular-weight introduction */
+    .hero .hero-lead{max-width:940px;gap:0;font-size:1.1rem;line-height:1.75}
+    .hero-intro-row{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;align-items:start;padding:17px 0;border-bottom:1px solid rgba(213,230,240,.16)}
+    .hero-intro-row:first-child{padding-top:0}.hero-intro-row:last-child{padding-bottom:0;border-bottom:0}
+    .hero-intro-row dt,.hero-intro-row dd{margin:0;font-weight:400;word-break:keep-all;overflow-wrap:break-word}
+    .hero-intro-row dt{padding-top:2px;color:#a9d8d4;font-size:.92rem;line-height:1.9}.hero-intro-row dd{color:#e2eaf2}
+    @media(max-width:680px){.hero .hero-lead{font-size:1.02rem;line-height:1.8}.hero-intro-row{grid-template-columns:1fr;gap:6px;padding:18px 0}.hero-intro-row dt{padding-top:0;font-size:.86rem;line-height:1.5;letter-spacing:.02em}}
   </style>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a><div class="progress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="처음으로"><span class="brand-mark">KS</span><span>김상화<small>서비스 기획 · 프로젝트 리드 · 테스트 v2.4</small></span></a>
+      <a class="brand" href="#top" aria-label="처음으로"><span class="brand-mark">KS</span><span>김상화<small>서비스 기획 · 프로젝트 리드 · 테스트 v2.5</small></span></a>
       <nav class="nav" aria-label="주요 메뉴">
         <a href="#work">대표 사례</a><a href="#vibe">AI 활용</a><a href="#proof">검증 자료</a><a href="#fit">일하는 방식</a><a href="#career">경력</a><a href="#contact">연락</a>
       </nav>
@@ -298,7 +305,11 @@
           <div class="hero-copy">
             <p class="hero-position"><span>김상화 · 15년+ IT 서비스 경력</span> 서비스 기획 · 프로젝트 관리</p>
             <h1><em>기술과 운영을 이해하는</em><br>서비스 PM, 김상화입니다.</h1>
-            <div class="hero-lead"><p>서비스의 정책과 화면을 설계하고, 개발사와 범위·일정·검수를 조율합니다.</p><p>출시와 운영 준비를 챙기며, 조직 IT와 정보보안·개인정보보호 업무도 함께 맡고 있습니다.</p><p>AI 도구에 역할을 나눠 맡기고, 기획한 화면과 동작을 직접 확인하며 개선합니다.</p></div>
+            <dl class="hero-lead">
+              <div class="hero-intro-row"><dt>기획·PM</dt><dd>정책과 화면을 설계하고, 개발사와 범위·일정·검수를 조율합니다.</dd></div>
+              <div class="hero-intro-row"><dt>운영·정보보호</dt><dd>출시·운영 준비와 조직 IT, 정보보안·개인정보보호를 맡습니다.</dd></div>
+              <div class="hero-intro-row"><dt>AI 활용</dt><dd>AI에 역할을 나눠 맡기고, 기획한 화면과 동작을 직접 확인하며 개선합니다.</dd></div>
+            </dl>
             <div class="hero-keywords" aria-label="핵심 역량 키워드"><span>서비스 기획·PM</span><span>기술 이해·실행 검증</span><span>협력사 리딩</span><span>정보보안·개인정보보호</span></div>
             <div class="hero-actions"><a class="btn" href="#work">출시·수행 사례 보기</a><a class="btn ghost" href="#contact">연락하기</a></div>
           </div>
@@ -636,7 +647,7 @@
     <section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="section-kicker">다음 프로젝트</p><h2>다음 서비스를<br>함께 만들고 싶습니다.</h2><p>서비스 기획·프로젝트 관리·정보보호가 함께 필요한 일이라면 이야기 나누고 싶습니다.</p></div><div class="contact-links"><a class="btn dark" href="mailto:kksh0378@naver.com">이메일로 이야기하기</a><a class="btn line" href="#work">대표 사례 다시 보기</a></div></div></section>
   </main>
 
-  <footer><div class="wrap footer-inner"><span>© 김상화. Career Portfolio. · 테스트 v2.4</span><span>수정·검수용 페이지입니다.</span></div></footer>
+  <footer><div class="wrap footer-inner"><span>© 김상화. Career Portfolio. · 테스트 v2.5</span><span>수정·검수용 페이지입니다.</span></div></footer>
 
   <button class="back-top" type="button" aria-label="맨 위로">↑</button>
 

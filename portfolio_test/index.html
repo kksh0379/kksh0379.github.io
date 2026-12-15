@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="description" content="기획의 뼈대를 세우고 기술·보안·운영을 연결해 서비스를 끝까지 완성하는 김상화의 경력 포트폴리오">
-  <title>테스트 | 김상화 | 서비스 PM · 기술·보안 연결형 리더</title>
+  <title>테스트 | 김상화 | 기술과 운영을 이해하는 서비스 PM</title>
   <link rel="canonical" href="https://kksh0379.github.io/portfolio/">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="김상화 · 서비스 PM 포트폴리오">
@@ -242,15 +242,33 @@
     .company-name a:hover{border-bottom-color:var(--navy)}
     .company-name a:after{content:"↗";margin-left:4px;font-size:.72em;color:var(--blue);vertical-align:top}
       .competency-evidence{display:block;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);color:var(--navy);font-size:.92rem;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+  
+    /* v1.2: case evidence and progressive disclosure */
+    .hero h1{max-width:1000px;font-size:clamp(2.65rem,4.15vw,3.75rem);line-height:1.16}.hero .hero-lead{max-width:830px;margin-top:28px;font-size:1.12rem;line-height:1.9}
+    .competency-card{min-height:0}.competency-card h3{font-size:1.35rem}.competency-card>p{margin-bottom:0}
+    .case-study{grid-column:1/-1;min-width:0;padding:36px 0 32px;border-top:1px solid var(--line);scroll-margin-top:calc(var(--header) + 24px)}
+    .case-heading h4{margin:0 0 18px;color:var(--navy);font-size:1.85rem;line-height:1.4;letter-spacing:-.035em}.case-heading>p:last-child{color:var(--ink-2);font-size:1rem;line-height:1.8}
+    .case-roles{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0 30px;padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff}.case-roles dt{margin-bottom:8px;font-weight:850;color:var(--navy)}.case-roles dd{margin:0;font-size:.94rem;line-height:1.8;color:var(--ink-2)}
+    .decision-case{border-top:1px solid #b9cbd8;scroll-margin-top:calc(var(--header) + 24px)}.decision-case:last-of-type{border-bottom:1px solid #b9cbd8}.decision-case>summary{display:grid;grid-template-columns:1fr 28px;gap:6px 18px;position:relative;padding:22px 0;cursor:pointer;list-style:none}.decision-case>summary::-webkit-details-marker{display:none}.decision-case>summary>span:first-child{color:var(--blue);font-size:.84rem;font-weight:800}.decision-case>summary>strong{grid-column:1;color:var(--navy);font-size:1.17rem;line-height:1.55}.decision-toggle{grid-column:2;grid-row:1/span 2;align-self:center;text-align:center}.decision-toggle:after{content:'+';font-size:1.7rem;color:var(--navy)}.decision-case[open] .decision-toggle:after{content:'−'}
+    .decision-body{padding:0 0 28px}.decision-facts{margin:0}.decision-facts>div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:22px;padding:16px 0;border-top:1px solid #d7e0e7}.decision-facts dt{color:var(--navy);font-size:.94rem;font-weight:850}.decision-facts dd{margin:0;color:var(--ink-2);font-size:.97rem;line-height:1.85}
+    .recommend-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:24px 0 16px;padding:0;list-style:none;gap:8px}.recommend-flow li{display:flex;align-items:center;justify-content:center;position:relative;min-height:70px;padding:12px 8px;border:1px solid #bccfdd;border-radius:10px;background:#fff;color:var(--navy);font-size:.83rem;font-weight:800;text-align:center}.recommend-flow li:not(:last-child):after{content:'›';position:absolute;right:-8px;z-index:1;background:#eef2f6;color:#52718a}
+    .case-note,.case-source{margin:16px 0 8px;color:var(--ink-2);font-size:.86rem;line-height:1.8}.case-link{display:inline-flex;align-items:center;min-height:44px;color:var(--navy);font-size:.94rem;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+    .ai-criteria{margin:14px 0 0;font-size:.86rem}.ai-criteria>div{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line)}.ai-criteria dt{font-weight:850;color:var(--navy)}.ai-criteria dd{margin:0;color:var(--ink-2);line-height:1.7}
+    .evidence-compact{padding:42px 0}.evidence-compact h2{font-size:1.05rem;color:#bdd5e5;letter-spacing:0}.career-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:24px 0 12px}.career-facts strong{display:block;margin-bottom:10px;font-size:1.6rem;color:#a9d8d4}.career-facts span{font-size:.9rem;line-height:1.6;color:#d2dee9}.evidence-compact a{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;text-decoration:underline;text-underline-offset:4px;color:#d2dee9}
+    .method-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.method-grid .cap-card{min-height:0}.method-grid .cap-card h3{margin-top:22px;font-size:1.25rem}.method-grid .cap-card p{font-size:.97rem;line-height:1.85}
+    .support-details{margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.support-details>summary{padding:22px 0;font-size:1rem;font-weight:850;cursor:pointer}.support-body{padding:0 0 28px}.fit .support-details{border-color:rgba(255,255,255,.25)}.about{padding:40px 0}.about .support-details{margin-top:0}.about .about-intro{padding-top:26px}.about .execution-overview{padding:40px 0 0}.about .execution-layout{padding:0;width:100%}.about .execution-chain h2{font-size:1.8rem}
+    .manuscript-cover{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:340px;padding:66px 26px 26px;border:1px solid #c4d2db;border-radius:5px;background:linear-gradient(150deg,#102e43,#244d60);color:#fff;box-shadow:0 16px 34px -14px rgba(30,40,55,.32)}.manuscript-cover .manuscript-label{font-size:.7rem;letter-spacing:.14em;color:#a9d8d4}.manuscript-cover strong{font-size:1.75rem;line-height:1.55;letter-spacing:-.045em}.manuscript-cover>span:last-child{font-size:.75rem;line-height:1.6;color:#c5d7df}
+    @media(max-width:960px){.case-roles{gap:18px}.career-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.method-grid{grid-template-columns:1fr}.method-grid .cap-card{padding:26px}.method-grid .cap-card h3{margin-top:14px}}
+    @media(max-width:680px){.hero h1{font-size:clamp(2.1rem,8.8vw,3rem);line-height:1.25}.hero .hero-lead{font-size:1.04rem;margin-top:24px}.case-study{padding:28px 0}.case-heading h4{font-size:1.45rem}.case-roles{grid-template-columns:1fr;padding:20px}.decision-case>summary>strong{font-size:1.08rem}.decision-facts>div{grid-template-columns:1fr;gap:8px}.decision-facts dd{font-size:1rem}.recommend-flow{grid-template-columns:1fr}.recommend-flow li{min-height:48px;font-size:.94rem}.recommend-flow li:not(:last-child):after{content:'⌄';right:auto;bottom:-13px;left:calc(50% - 7px)}.evidence-compact{padding:30px 0}.career-facts{gap:24px 18px}.career-facts strong{font-size:1.35rem}.ai-criteria>div{grid-template-columns:1fr;gap:4px}.manuscript-cover{max-width:280px;width:100%;min-height:340px;margin:auto}.about .about-intro h2{font-size:1.7rem}}
   </style>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a><div class="progress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="처음으로"><span class="brand-mark">KS</span><span>김상화<small>서비스 기획 · 프로젝트 리드 · 테스트 v1.1</small></span></a>
+      <a class="brand" href="#top" aria-label="처음으로"><span class="brand-mark">KS</span><span>김상화<small>서비스 기획 · 프로젝트 리드 · 테스트 v1.2</small></span></a>
       <nav class="nav" aria-label="주요 메뉴">
-        <a href="#summary">기여</a><a href="#work">사례</a><a href="#vibe">AI 활용</a><a href="#evidence">경력 근거</a><a href="#proof">외부 검증</a><a href="#fit">일하는 방식</a><a href="#career">경력</a><a href="#about">소개</a><a href="#contact">연락</a>
+        <a href="#work">대표 사례</a><a href="#vibe">AI 활용</a><a href="#proof">검증 자료</a><a href="#fit">일하는 방식</a><a href="#career">경력</a><a href="#contact">연락</a>
       </nav>
       <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
     </div>
@@ -261,13 +279,9 @@
       <div class="wrap">
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="hero-position"><span>김상화 · 15년+ 서비스 PM</span> 실무 기반의 연결형 리더</p>
-            <h1>서비스를 출시하고,<br><em>운영에 필요한 기준까지</em><br>함께 설계합니다.</h1>
-            <ul class="hero-lead" aria-label="프로젝트를 완성하는 방식">
-              <li>나의AAC의 서비스 정의부터 개발·검수·출시·운영 준비까지 총괄했습니다.</li>
-              <li>기술·협력사·개인정보 처리 조건을 정책과 화면, 일정에 연결합니다.</li>
-              <li><strong>AI·MCP·API를 개인 서비스에 직접 적용하며 기획의 실행 범위를 넓히고 있습니다.</strong></li>
-            </ul>
+            <p class="hero-position"><span>김상화 · 15년+ IT 서비스 경력</span> 서비스 기획 · 프로젝트 관리</p>
+            <h1><em>기술과 운영을 이해하는</em><br>서비스 PM, 김상화입니다.</h1>
+            <p class="hero-lead">나의AAC의 서비스 정의부터 개발·검수·출시·운영 준비까지 총괄했습니다. <strong>모호한 요구를 개발 가능한 기준으로 바꾸고, 기술·협력사·정보보호 조건을 맞춰 서비스로 완성합니다.</strong></p>
             <div class="hero-keywords" aria-label="핵심 역량 키워드"><span>서비스 기획·PM</span><span>기술 이해·실행 검증</span><span>협력사 리딩</span><span>정보보안·개인정보보호</span></div>
             <div class="hero-actions"><a class="btn" href="#work">출시·수행 사례 보기</a><a class="btn ghost" href="#contact">연락하기</a></div>
           </div>
@@ -277,19 +291,19 @@
 
     <section class="summary" id="summary">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">기여</div><div><p class="section-kicker">조직에 기여할 수 있는 일</p><h2>합류 후 맡을 수 있는 일,<br>네 가지 경험으로 설명합니다</h2><p class="section-copy">서비스를 구체화하고, 여러 팀의 실행 조건을 맞추고, 운영까지 준비합니다. 각 역량은 아래의 실제 수행 사례와 연결해 확인할 수 있습니다.</p></div></div>
+        <div class="section-head reveal"><div class="section-number">기여</div><div><p class="section-kicker">조직에 기여할 수 있는 일</p><h2>서비스 기획과 출시를 중심으로,<br>기술·협업·정보보호를 연결합니다</h2><p class="section-copy">주된 역할은 서비스 기획과 프로젝트 관리입니다. 기술을 직접 검증한 경험과 협력사 조율, 정보보호 실무를 그 역할에 함께 활용합니다.</p></div></div>
         <div class="competency-grid">
-          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">01</span><span class="competency-field">서비스 전략 · 프로젝트 관리</span></div><h3>끝을 아는 기획</h3><p>문제 정의와 정책·화면·범위·일정·검수·운영까지 서비스의 전체 생애주기를 관리합니다.</p><dl><div><dt>할 수 있는 일</dt><dd>요구사항, 정책, 화면, 관리자 기능, 일정과 위험 관리</dd></div><div><dt>기대 효과</dt><dd>기획 의도가 출시와 운영 과정에서 흐려지지 않습니다.</dd></div></dl><a class="competency-evidence" href="#work">사례 확인 · 나의AAC · 서비스 정의부터 출시까지 ↗</a></article>
-          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">02</span><span class="competency-field">기술 이해 · 실행 검증</span></div><h3>AI와 기술을 실무에 적용하는 PM</h3><p>AI 코딩 도구·MCP·외부 API를 익히고, 데이터 수집·AI 기능·배포·운영을 개인 서비스에 직접 적용하며 기술 이해를 넓혔습니다.</p><dl><div><dt>기여 방식</dt><dd>기능 목적과 데이터 흐름, AI 입력·출력, 예외 조건과 검수 기준을 구체화</dd></div><div><dt>강점</dt><dd>직접 적용한 경험을 바탕으로 구현 가능성과 운영 조건을 개발 조직과 논의</dd></div></dl><a class="competency-evidence" href="#vibe">사례 확인 · 휴스코프 · AI·데이터·배포 적용 ↗</a></article>
-          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">03</span><span class="competency-field">협력사 · 이해관계자 조율</span></div><h3>여러 팀을 한 일정으로 움직이는 리딩</h3><p>내부 조직과 외부 협력사의 역할·의사결정권·검수 기준을 분명히 나누고 쟁점을 끝까지 관리합니다.</p><dl><div><dt>할 수 있는 일</dt><dd>역할과 책임, 일정, 회의체, 이슈·변경·품질 관리</dd></div><div><dt>기대 효과</dt><dd>담당자 사이의 공백과 뒤늦은 재협의를 줄입니다.</dd></div></dl><a class="competency-evidence" href="#work">사례 확인 · 나의AAC · 협력사 개발·검수 총괄 ↗</a></article>
-          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">04</span><span class="competency-field">정보보안 · 개인정보보호</span></div><h3>보안을 나중에 붙이지 않는 설계</h3><p>현재 정보보안·개인정보보호 담당자로서 개인정보 흐름, 권한, 위탁, 로그, 법적 준수 조건을 기획 단계부터 반영합니다.</p><dl><div><dt>할 수 있는 일</dt><dd>개인정보 처리 흐름, 접근권한, 위탁, 로그, 사고 대응 조건 검토</dd></div><div><dt>기대 효과</dt><dd>출시 직전 발견되는 보안·운영 위험을 앞단에서 줄입니다.</dd></div></dl><a class="competency-evidence" href="#work">사례 확인 · 조직 IT·보안 · 멤버십 설계 ↗</a></article>
+          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">01</span><span class="competency-field">서비스 전략 · 프로젝트 관리</span></div><h3>서비스 정의부터 출시 준비까지</h3><p>문제 정의와 정책·화면·범위·일정·검수·운영까지 서비스의 전체 생애주기를 관리합니다.</p><a class="competency-evidence" href="#aac-deep-dive" data-project="aac">사례 확인 · 나의AAC의 판단과 검증 ↗</a></article>
+          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">02</span><span class="competency-field">기술 이해 · 실행 검증</span></div><h3>요구사항을 직접 검증하는 기술 이해</h3><p>나의AAC 추천 기준을 엑셀·Python으로 사전 검증했습니다. 개인 서비스에서는 AI 코딩 도구·MCP·API를 구현과 운영에 적용합니다.</p><a class="competency-evidence" href="#vibe">사례 확인 · 휴스코프 · AI·데이터·배포 적용 ↗</a></article>
+          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">03</span><span class="competency-field">협력사 · 이해관계자 조율</span></div><h3>내부 조직과 개발사의 실행 조건 조율</h3><p>개발사의 API 연동·일정과 기술 제공 조직의 사용 조건, 재무·법무 검토를 연결해 AI 음성 도입을 조율했습니다.</p><a class="competency-evidence" href="#aac-voice" data-project="aac">사례 확인 · AI 음성 기술 도입 ↗</a></article>
+          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">04</span><span class="competency-field">정보보안 · 개인정보보호</span></div><h3>개인정보·보안을 포함한 서비스 설계</h3><p>현재 정보보안·개인정보보호 담당자로서 개인정보 흐름, 권한, 위탁, 로그, 법적 준수 조건을 기획 단계부터 반영합니다.</p><a class="competency-evidence" href="#work" data-project="it">사례 확인 · 조직 IT·보안 운영 ↗</a></article>
         </div>
       </div>
     </section>
 
     <section class="work" id="work">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">사례</div><div><p class="section-kicker">역량이 함께 작동한 사례</p><h2>무엇을 맡았고,<br>어디까지 완성했는지 보여드립니다</h2><p class="section-copy">출시한 서비스, 다시 설계한 업무 흐름, 현재 담당하는 운영과 진행 중인 과제를 구분했습니다. 결과와 함께 제가 맡은 범위와 협업 방식을 정리했습니다.</p></div></div>
+        <div class="section-head reveal"><div class="section-number">사례</div><div><p class="section-kicker">역량이 함께 작동한 사례</p><h2>요구를 구체화하고 검증해,<br>실제 서비스로 연결한 사례</h2><p class="section-copy">나의AAC에서는 추천 기준 설계와 사전 검증, AI 음성 도입 협의를 맡았습니다. 출시 결과와 함께 직접 판단한 일, 협업으로 구현한 일, 다음 과제에 적용할 교훈을 정리했습니다.</p></div></div>
         <div class="work-showcase">
         <div class="tabs" role="tablist" aria-label="대표 프로젝트 선택">
           <button class="tab" id="tab-aac" role="tab" aria-selected="true" aria-controls="panel-aac" data-index="01">나의AAC</button>
@@ -313,6 +327,28 @@
             <button class="visual-card zoomable" type="button" aria-label="나의AAC 설정과 공유 화면 확대 보기" data-src="assets/services/reconstructed/myaac-voice-screen-v2.webp|assets/services/myaac-gallery/Tablet03.webp|assets/services/myaac-gallery/Tablet04.webp|assets/services/myaac-gallery/Mobile03.webp|assets/services/reconstructed/myaac-app-screen-v2.webp" data-caption="나의AAC 음성 설정 화면 · 원본 자료 기반 재구성|상징판 편집 화면|상황판 공유 화면|사용자 공유 화면 · 모바일|나의AAC 앱 사용 화면 · 원본 자료 기반 재구성"><img src="assets/services/reconstructed/myaac-voice-screen-v2.webp" alt="나의AAC 음성 설정 화면 재구성"><span class="visual-label more">음성·편집·공유</span></button>
           </div>
           <div class="project-info"><div class="project-meta"><span class="tag">공익 서비스</span><span class="tag">웹·앱</span><span class="tag">총괄 PM</span></div><span class="year">2021.10–2024.03</span><h3>나의AAC</h3><p><strong>결과 · 2024년 3월 10일 출시.</strong> 총괄 PM으로 서비스 정의부터 협력사 개발·검수·출시·운영 준비까지 담당했습니다.</p><ul class="project-points"><li><strong>기획 × 기술</strong>조작 부담과 접근성 기준을 기능 우선순위와 검수 조건으로 구체화</li><li><strong>협력사 리딩</strong>장기 프로젝트의 범위·일정·쟁점·의사결정 이력을 끝까지 관리</li><li><strong>출시 × 운영</strong>앱과 관리자 기능, 검수·배포·운영 준비를 하나의 일정으로 연결</li></ul><div class="project-links"><a class="btn dark" href="https://play.google.com/store/apps/details?id=kr.or.myaac.app&amp;hl=ko" target="_blank" rel="noreferrer">앱 보기</a></div></div>
+          <div class="case-study" id="aac-deep-dive" aria-labelledby="aac-case-title">
+            <div class="case-heading"><p class="section-kicker">나의AAC · 판단과 검증</p><h4 id="aac-case-title">원하는 기능을 말하는 데서,<br>개발할 수 있는 기준을 만드는 일까지</h4><p>그림상징과 음성으로 의사 표현을 돕는 서비스입니다. 기존 이용 경험을 이어받으면서 사용자 흐름·데이터·관리자 기능을 새로 설계하는 구축 과제를 맡았습니다.</p></div>
+            <dl class="case-roles"><div><dt>직접 맡은 일</dt><dd>서비스·요구사항 정의, 추천 기준 설계와 사전 계산 검증, 기술 도입 협의, 개발·검수·출시 준비 총괄</dd></div><div><dt>협업으로 완성한 일</dt><dd>개발사의 디자인·개발·수정, 기술 제공 조직의 음성 기술, 재무·법무 검토를 연결했습니다. 구현과 서비스 수상은 참여 조직이 함께 만든 결과입니다.</dd></div></dl>
+            <details class="decision-case" open>
+              <summary><span>01 · 추천 기준 설계</span><strong>빈도순 추천을 넘어, 태그와 사용 맥락을 반영하기</strong><span class="decision-toggle" aria-hidden="true"></span></summary>
+              <div class="decision-body">
+                <dl class="decision-facts"><div><dt>풀어야 할 문제</dt><dd>상징이 많아질수록 필요한 표현을 찾는 과정이 길어질 수 있었습니다. 자주 쓰는 순서만으로 추천하면 같은 상징이 반복될 수 있어, 현재 상징과의 관계와 이용자의 관심을 함께 고려했습니다.</dd></div><div><dt>선택한 기준</dt><dd>상징 태그와 사용 빈도에 TF-IDF 개념을 응용하고, 코사인 유사도로 후보를 비교했습니다. 현재 실행한 상징·기준 미달 후보는 제외하고, 관심 태그와 고정 추천 조건을 반영해 최종 순서를 정하도록 기획했습니다.</dd></div><div><dt>직접 확인한 것</dt><dd>엑셀로 빈도와 가중치를 계산하고, 예시 상징 데이터를 Python·scikit-learn으로 옮겨 유사도와 추천 순서가 어떻게 달라지는지 확인했습니다.</dd></div><div><dt>남긴 결과물</dt><dd>계산 예시와 후보 제외·중복 방지·정렬 조건을 개발사가 구현할 수 있는 요구사항으로 구체화했습니다. 아이디어를 예시 데이터로 계산해 확인하고, 구현에 필요한 정책과 예외 조건을 명세한 결과입니다.</dd></div></dl>
+                <ol class="recommend-flow" aria-label="기획한 추천 판단 흐름"><li>사용 기록·태그</li><li>가중치·유사도</li><li>후보 제외</li><li>관심·고정 조건</li><li>최종 추천 순서</li></ol>
+                <p class="case-note">직접 설계한 추천 기준을 설명하기 위해 만든 별도 데모입니다.</p><a class="case-link" href="https://kksh0379.github.io/nccf_cms/aac-recommend/" target="_blank" rel="noreferrer">추천 원리 시뮬레이터 보기 ↗</a>
+              </div>
+            </details>
+            <details class="decision-case" id="aac-voice">
+              <summary><span>02 · 기술 도입과 협업</span><strong>AI 음성의 API 연동과 사용 조건을 함께 정리하기</strong><span class="decision-toggle" aria-hidden="true"></span></summary>
+              <div class="decision-body"><dl class="decision-facts"><div><dt>도입 목적과 선택</dt><dd>그림상징과 문장을 음성으로 전달하는 핵심 기능에 본사의 AI 음성 기술을 적용하고자 했습니다. 외부 상용 서비스도 비교 대상으로 두고 가격 체계와 사용 조건을 조사했습니다.</dd></div><div><dt>직접 조율한 일</dt><dd>예상 사용량과 비용 산정 근거를 정리하고, 재무·법무 검토에 필요한 질문에 답했습니다. 기술 제공 조직과 개발사 사이에서는 API 연동 방식·일정·운영 조건을 조율했습니다.</dd></div><div><dt>협업 결과</dt><dd>여러 조직의 검토와 개발사의 연동을 거쳐 AI 음성이 서비스에 적용됐습니다. 제 역할은 음성 모델 개발이 아니라, 기술을 도입할 수 있는 요구와 사용·운영 조건을 연결하는 일이었습니다.</dd></div></dl></div>
+            </details>
+            <details class="decision-case" id="aac-handover">
+              <summary><span>03 · 구축 이후의 운영 전환</span><strong>다음 개발사가 이어받을 수 있도록 기능을 명세하기</strong><span class="decision-toggle" aria-hidden="true"></span></summary>
+              <div class="decision-body"><dl class="decision-facts"><div><dt>전환 과제 · 2024년 말</dt><dd>운영사가 바뀌는 과정에서 소스코드와 화면만으로 전달하기 어려운 기능의 동작 조건과 외부 연동 맥락을 정리해야 했습니다.</dd></div><div><dt>직접 남긴 자료</dt><dd>운영 제안요청서와 서비스 전체 기능명세서를 작성했습니다. 사용자·보호자, 검색·추천, AI 음성, 콘텐츠·관리자 기능을 실제 화면과 대조하며 정리했습니다.</dd></div><div><dt>결과와 회고</dt><dd>새 운영사 선정과 서비스 운영이 이어졌습니다. 다만 일회성 명세 작성만으로 지식의 집중이 해결되지는 않았습니다. 결정 이유와 변경 이력을 평소에 축적해야 한다는 교훈을 다음 업무의 기준으로 남겼습니다.</dd></div></dl></div>
+            </details>
+            <p class="case-source">프로젝트 회고 원고의 수행 기록을 바탕으로 정리했습니다. 개발 결과·외부 평가는 아래 검증 자료에서 확인할 수 있습니다.</p><a class="case-link" href="#proof">서비스 수상·접근성 인증 확인하기 ↓</a>
+          </div>
+
         </article>
 
         <article class="project-panel" id="panel-it" role="tabpanel" aria-labelledby="tab-it" hidden>
@@ -339,7 +375,7 @@
 
     <section class="vibe" id="vibe">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">AI 활용</div><div><p class="section-kicker">새로운 기술을 실제 서비스에 적용한 경험</p><h2>AI를 맡기는 기준부터 배포까지,<br>직접 쓰는 서비스로 검증합니다</h2><p class="section-copy">개인 서비스 휴스코프에서 기능 목적과 데이터 흐름을 정하고, AI의 입력·출력과 검수 기준을 구체화했습니다. AI 코딩 도구·MCP·API 연동 경험을 요구사항 설계와 기술 협업에 활용합니다.</p></div></div>
+        <div class="section-head reveal"><div class="section-number">AI 활용</div><div><p class="section-kicker">새로운 기술을 실제 서비스에 적용한 경험</p><h2>추천 기준을 직접 검증한 경험에서,<br>생성형 AI 서비스 운영으로</h2><p class="section-copy">나의AAC에서는 추천에 필요한 데이터와 판단 기준을 설계했습니다. 이후 개인 서비스 휴스코프에서 Claude API·MCP·외부 API·배포 환경을 직접 연결하며, 생성형 AI의 입력·출력과 운영 조건으로 학습 범위를 넓혔습니다.</p></div></div>
 
         <article class="vibe-feature reveal" aria-labelledby="hscope-title">
           <div class="vf-copy">
@@ -354,7 +390,7 @@
             <p class="vf-intro">일상과 업무에 필요한 정보를 찾고 정리하는 시간을 줄이려고 만들었습니다. 서비스 PM의 관점에서 정책·화면·데이터 흐름을 설계하고, Claude Code와 ChatGPT를 활용해 구현·검증·개선을 이어갔습니다. 뉴스·행사·맛집·재무세무·스크랩을 직접 사용하면서 기술 연동과 배포, 성능과 비용까지 다루고 있습니다.</p>
             <div class="vf-practice" aria-label="휴 스코프에서 적용한 기술과 PM 역량">
               <article><span class="vf-practice-no">01 · 작업 범위와 실행 연결</span><h4>기획·코드·배포를 한 작업 흐름으로</h4><p>GitHub·Render MCP를 개발 작업에 활용하고, AI 코딩 도구와 저장소·배포 환경을 연결했습니다. 요구사항을 작업 단위로 구체화하고 변경 결과를 확인하며 개선을 이어갑니다.</p><p class="vf-value">기술 협업에 필요한 구조와 실행 조건을 이해합니다.</p></article>
-              <article><span class="vf-practice-no">02 · AI에 맡길 일과 확인 기준</span><h4>AI의 입력·출력·사용 조건까지 설계</h4><p>Anthropic API를 기사 요약·보안 분류·동향 리포트·행사 추천에 연결했습니다. 응답 형식을 정하고, 수집된 행사 안에서 추천하도록 결과를 검증합니다.</p><p class="vf-value">AI 기능을 구체적인 요구사항과 검수 기준으로 바꿉니다.</p></article>
+              <article><span class="vf-practice-no">02 · Claude API와 검수 기준</span><h4>행사 추천의 대상과 응답 형식을 제한</h4><p>Anthropic API를 기사 요약·보안 분류·동향 리포트·행사 추천에 연결했습니다.</p><dl class="ai-criteria"><div><dt>입력 범위</dt><dd>수집된 행사 데이터를 추천 대상으로 제공</dd></div><div><dt>출력 조건</dt><dd>정해진 응답 형식으로 결과를 받도록 설계</dd></div><div><dt>검수 기준</dt><dd>추천 결과가 수집된 행사 범위에 속하는지 확인</dd></div></dl><p class="vf-value">AI에 맡길 작업과 사람이 확인할 조건을 함께 정합니다.</p></article>
               <article><span class="vf-practice-no">03 · 데이터 출처와 서비스 흐름</span><h4>필요한 데이터를 서비스 흐름으로 통합</h4><p>RSS·웹 수집과 카카오 로컬·한국은행 ECOS·OpenDART API를 활용했습니다. 위치·경제지표·공시 정보를 검색·읽기·저장 흐름에 연결합니다.</p><p class="vf-value">데이터 출처와 연동 방식을 기능 설계에 반영합니다.</p></article>
               <article><span class="vf-practice-no">04 · 실사용과 운영 개선</span><h4>사용 중 드러나는 문제까지 개선</h4><p>Python·Flask 서비스를 Render에 배포하고 외부 PostgreSQL로 데이터를 저장합니다. 캐시·백그라운드 처리·중복 호출 제한을 적용하고, 실패 시 기본 화면을 유지하는 흐름과 테스트를 반영했습니다.</p><p class="vf-value">속도·호출 비용·오류 대응을 함께 고려합니다.</p></article>
             </div>
@@ -453,32 +489,21 @@
 
         </div>
 
-        <div class="library-callout reveal"><div><strong>바이브 코딩 결과물 더 보기</strong><p>기획·구현 상세와 전체 목록을 한 곳에서 볼 수 있습니다.</p></div><a class="btn" href="/nccf_cms/works/" target="_blank" rel="noreferrer">전체 보기</a></div>
+        <div class="library-callout reveal"><div><strong>기획·인터랙션 검증 데모 더 보기</strong><p>기획·구현 상세와 전체 목록을 한 곳에서 볼 수 있습니다.</p></div><a class="btn" href="/nccf_cms/works/" target="_blank" rel="noreferrer">전체 보기</a></div>
 
         <p class="vibe-note reveal">※ 휴 스코프 아래의 데모는 기획 의도와 인터랙션 검증을 위해 직접 구현한 화면입니다. 일부 데이터는 예시이며 실제 운영 화면과 차이가 있을 수 있습니다.</p>
       </div>
     </section>
 
-    <section class="evidence" id="evidence">
-      <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">경력 근거</div><div><p class="section-kicker">경력으로 확인되는 근거</p><h2>넓게 경험했고,<br>한 조직에서는 깊게 책임졌습니다</h2><p class="section-copy">과장된 추정치보다 실제 근속과 담당 역할, 출시 사례와 외부 검증으로 역량을 보여드립니다.</p></div></div>
-        <div class="evidence-grid">
-          <article class="evidence-stat reveal"><strong>15년+</strong><span>IT 서비스 경력</span><p>운영에서 시작해 기획·PM, 조직 IT와 보안으로 역할을 확장했습니다.</p></article>
-          <article class="evidence-stat reveal"><strong>약 9년</strong><span>동일 근무지 장기 경험</span><p>업무와 사람을 깊이 이해하며 운영자에서 프로젝트 책임자로 성장했습니다.</p></article>
-          <article class="evidence-stat reveal"><strong>4가지 환경</strong><span>그룹 IT · 개발사 · 에이전시 · 비영리</span><p>서로 다른 조직의 의사결정 방식과 실행 조건을 경험했습니다.</p></article>
-          <article class="evidence-stat reveal"><strong>현재</strong><span>멤버십 기능 + 조직 IT·보안</span><p>신규 서비스 기획과 정보보안·개인정보보호 업무를 함께 맡고 있습니다.</p></article>
-        </div>
-        <div class="evidence-ribbon reveal"><span><small>경력에서 확인되는</small>실제 결과</span><ul><li>나의AAC 출시</li><li>가치지음 멤버십 추진</li><li>조직 IT·보안 운영</li><li>국내외 디자인·서비스 수상</li></ul></div>
-      </div>
-    </section>
+
 
     <section class="proof" id="proof">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">외부 검증</div><div><p class="section-kicker">외부에서 확인된 결과</p><h2>설명보다 먼저 확인할 수 있는<br>공식 경력 인증과 수상입니다</h2><p class="section-copy">소프트웨어 진흥법에 근거한 경력증명서로 전 근무 경력이 확인되며, 나의AAC와 참여 서비스가 받은 디자인·서비스 분야 수상과 네 가지 기기 환경의 모바일 접근성 인증을 공식 자료와 함께 정리했습니다.</p></div></div>
+        <div class="section-head reveal"><div class="section-number">외부 검증</div><div><p class="section-kicker">서비스 평가 · 근무 이력 확인</p><h2>참여 서비스가 받은 평가와<br>경력을 확인하는 자료</h2><p class="section-copy">수상과 접근성 인증은 협업으로 완성한 서비스의 외부 평가입니다. 개인의 담당 범위는 수행 사례에, 근무 이력의 사실 확인은 경력증명서에 구분해 담았습니다.</p></div></div>
         <div class="credential-grid">
           <article class="credential-card reveal">
             <button class="credential-preview zoomable" type="button" data-src="assets/credentials/career-cert.webp" data-caption="소프트웨어기술자 경력증명서 (소프트웨어 진흥법 근거) · 전 근무 경력 및 수상 확인 · 개인정보 비공개 처리"><img src="assets/credentials/career-cert.webp" alt="개인정보를 가린 소프트웨어기술자 경력증명서 - 전 근무 경력과 수상 이력이 공식 확인됨"></button>
-            <div class="credential-copy"><span>공식 인증 · 소프트웨어 진흥법</span><h3>소프트웨어기술자<br>경력증명서</h3><p>전 근무 경력과 수상 이력을 공적 기관이 확인</p></div>
+            <div class="credential-copy"><span>근무 이력 확인 · 경력증명서</span><h3>소프트웨어기술자<br>경력증명서</h3><p>전 근무 경력과 수상 이력을 공적 기관이 확인</p></div>
           </article>
           <article class="credential-card reveal">
             <button class="credential-preview zoomable" type="button" data-src="assets/credentials/if-design-2025.webp" data-caption="iF DESIGN AWARD 2025 WINNER · 나의AAC · 협력사 개인정보 비공개 처리"><img src="assets/credentials/if-design-2025.webp" alt="협력사 개인정보를 가린 iF 디자인 어워드 2025 나의AAC 수상 증서"></button>
@@ -501,20 +526,19 @@
             <div class="credential-copy"><span>2021 · 참여 프로젝트</span><h3>웹어워드 코리아<br>생활쇼핑몰분야 최우수상</h3><p>한살림 장보기 · (주)프레임아웃 기획 참여(김상화 매니저) · 공식 평가내역 기반 재구성</p></div>
           </article>
         </div>
-        <article class="book-card reveal"><div class="book-cover"><span class="book-lock">🔒 비공개</span><img src="assets/services/decoy-cover.svg" alt="과정의 언어 표지"></div><div><p class="section-kicker">프로젝트 기록</p><h3>과정의 언어</h3><p>기획부터 운영까지, 하나의 일을 완주하며 남긴 과정과 판단의 기록을 한 권으로 정리했습니다.</p><p class="book-meta">단행본 · 총 187페이지</p><a class="btn dark" href="https://kksh0379.github.io/nccf_cms/book-preview/" target="_blank" rel="noreferrer">책 소개 보기</a></div></article>
+        <article class="book-card reveal"><div class="book-cover manuscript-cover" aria-label="비공개 프로젝트 회고 원고"><span class="book-lock">비공개 원고</span><span class="manuscript-label">PROJECT MEMOIR</span><strong>서비스는<br>어디서 망가질 수<br>있는가</strong><span>김상화 · 프로젝트의 판단과 운영 기록</span></div><div><p class="section-kicker">경험을 다음 판단의 근거로</p><h3>서비스는 어디서 망가질 수 있는가</h3><p>나의AAC 구축에서 마주한 요구사항·추천 기준·기술 협업·운영 전환을 돌아본 원고입니다. 수행한 일과 당시의 한계를 함께 기록하며, 다음 프로젝트에서 확인할 기준을 정리했습니다.</p><p class="book-meta">비공개 원고 · PDF 197쪽</p><a class="btn dark" href="#aac-deep-dive" data-project="aac">원고에서 정리한 수행 사례 보기</a></div></article>
       </div>
     </section>
 
     <section class="fit" id="fit">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">일하는 방식</div><div><p class="section-kicker">팀의 실행을 돕는 방식</p><h2>팀이 더 빠르고 안전하게<br>실행할 수 있는 기준을 만듭니다</h2><p class="section-copy">실무를 놓지 않되 모든 일을 혼자 쥐지 않습니다. 우선순위와 의사결정권을 분명히 하고, 구성원이 같은 기준으로 끝까지 실행하도록 돕습니다.</p></div></div>
-        <div class="cap-grid">
-          <article class="cap-card reveal"><span class="cap-no">01</span><h3>판단</h3><p>무엇을 먼저 해결해야 하는지, 지금 결정할 것과 검증할 것을 구분합니다.</p></article>
-          <article class="cap-card reveal"><span class="cap-no">02</span><h3>설계</h3><p>사용자 흐름뿐 아니라 정책·데이터·예외·관리자 운영까지 한 구조로 봅니다.</p></article>
-          <article class="cap-card reveal"><span class="cap-no">03</span><h3>조율</h3><p>기획·개발·운영·보안·외부 협력사의 언어를 실행 가능한 기준으로 맞춥니다.</p></article>
-          <article class="cap-card reveal"><span class="cap-no">04</span><h3>운영</h3><p>출시를 끝으로 보지 않고 권한·문의·장애·개선 요청이 이어지는 조건을 준비합니다.</p></article>
+        <div class="section-head reveal"><div class="section-number">일하는 방식</div><div><p class="section-kicker">팀의 실행을 돕는 방식</p><h2>수행 경험과 시행착오에서<br>다음 프로젝트의 기준을 남깁니다</h2><p class="section-copy">추천 기준 설계, AI 음성 도입, 운영 전환을 겪으며 다듬은 업무 기준입니다. 직접 문제를 풀어낸 경험과, 개인의 대응만으로 해결되지 않았던 한계를 함께 돌아봅니다.</p></div></div>
+        <div class="cap-grid method-grid">
+          <article class="cap-card reveal"><span class="cap-no">01 · 요구사항</span><h3>의견을 검수 가능한 조건으로</h3><p>제안요청서와 기능 요구사항을 작성하며 포함·제외할 범위와 예외 조건을 정리했습니다. 좋은 아이디어도 무엇을 확인해야 완료인지 설명할 수 있어야 합니다.</p></article>
+          <article class="cap-card reveal"><span class="cap-no">02 · 협업</span><h3>요청과 함께 목적·맥락 전달</h3><p>AI 음성 도입에서는 기술·재무·법무의 서로 다른 질문을 연결했습니다. 업무를 나눌 때도 연락처와 할 일에 더해, 필요한 이유와 판단 기준이 함께 전달되어야 합니다.</p></article>
+          <article class="cap-card reveal"><span class="cap-no">03 · 운영</span><h3>다음 담당자가 이해할 기록</h3><p>운영 전환을 위해 기능명세서를 작성했습니다. 전환 직전에 자료를 모으는 방식의 한계도 배웠습니다. 결정 이유와 변경 이력을 일상적으로 남기는 것이 다음 과제입니다.</p></article>
         </div>
-        <div class="radar-card reveal">
+        <details class="support-details"><summary>업무 범위와 판단 기준 자세히 보기</summary><div class="support-body"><div class="radar-card reveal">
           <div class="radar-chart">
             <svg viewBox="0 0 420 400" role="img" aria-labelledby="radarTitle radarDesc">
               <title id="radarTitle">경력 전반의 업무 비중</title><desc id="radarDesc">프로젝트 관리, 서비스 기획 설계, 리더십 협업, 제품 관리 운영, 정보보안 개인정보보호, 기술 이해 개발 협업의 상대 비중</desc>
@@ -526,6 +550,7 @@
           <div class="radar-copy"><p class="section-kicker">역량의 균형</p><h3>화면을 설계하는 기획자에서,<br>실행을 끝까지 책임지는 리더로</h3><p>프로젝트 관리와 서비스 기획을 중심으로 운영·보안·기술 협업까지 역할을 넓혀 왔습니다.</p><ul class="radar-legend"><li><strong>프로젝트 관리</strong><span>범위·일정·협력사·위험</span></li><li><strong>서비스 기획·설계</strong><span>정책·화면·관리자·예외</span></li><li><strong>리더십·협업</strong><span>의사결정 기준과 조율</span></li><li><strong>제품 관리·운영</strong><span>출시 이후 권한·장애·개선</span></li><li><strong>정보보안·개인정보보호</strong><span>현재 담당 업무와 서비스 반영</span></li><li><strong>기술 이해·개발 협업</strong><span>연동·데이터·검증 조건</span></li></ul></div>
         </div>
         <div class="self-card reveal"><div><p class="section-kicker">업무 판단 기준</p><h3>경험을 다음 결정의 기준으로 남깁니다</h3></div><ul class="self-list"><li><strong>문제가 생기면 직접 파고드는 편</strong><span>초기 대응 뒤에는 담당과 의사결정권을 다시 나눠 병목을 줄입니다.</span></li><li><strong>공익·사내 서비스 경험이 중심</strong><span>대규모 소비자 지표보다 활성화·이탈·운영 맥락으로 성과를 해석합니다.</span></li><li><strong>새로운 기술을 실제 작업에 적용</strong><span>AI·MCP·API 활용 경험을 요구사항과 검수 기준에 반영하고, 기술 판단은 개발자와 교차 검토합니다.</span></li><li><strong>결과가 달라도 일의 기준은 흔들지 않음</strong><span>성과는 과장하지 않고, 실패의 원인은 다음 프로젝트의 판단 기준으로 남깁니다.</span></li></ul></div>
+        </div></details>
         <div class="skill-stack" aria-label="실무 기반 상세">
           <div class="skill-item"><div class="skill-head"><span class="skill-no">01</span><span class="skill-title">서비스·프로젝트 기획</span></div><div class="skill-detail"><strong>정보 구조, 요구사항, 정책, 화면, 업무 흐름, 관리자 기능</strong>을 설계하고 범위·제안요청서·계약·일정·위험·협력사 관리를 연결합니다.</div></div>
           <div class="skill-item"><div class="skill-head"><span class="skill-no">02</span><span class="skill-title">인프라·조직 IT 운영</span></div><div class="skill-detail"><strong>서버, 네트워크, 클라우드, 업무 소프트웨어, 자산, 출입통제</strong>를 운영하고 대외 서비스의 기술 의사결정을 지원합니다.</div></div>
@@ -535,11 +560,13 @@
       </div>
     </section>
 
+    <section class="evidence evidence-compact" id="evidence" aria-labelledby="evidence-title"><div class="wrap"><h2 id="evidence-title">경력의 범위</h2><ul class="career-facts"><li><strong>15년+</strong><span>IT 운영에서 서비스 기획·PM으로</span></li><li><strong>약 9년</strong><span>동일 근무지에서 운영·기획 경험 축적</span></li><li><strong>4가지 환경</strong><span>그룹 IT · 개발사 · 에이전시 · 비영리</span></li><li><strong>현재 담당</strong><span>서비스 PM · 조직 IT · 정보보호</span></li></ul><a href="#career">회사별 담당 업무 보기 ↓</a></div></section>
+
     <section class="career" id="career">
       <div class="wrap">
         <div class="section-head reveal"><div class="section-number">경력</div><div><p class="section-kicker">경력</p><h2>운영을 이해하는 기획자에서<br>실행을 책임지는 리더로</h2><p class="section-copy">현장에서 운영을 배웠고, 서비스 기획과 프로젝트 관리로 역할을 넓혔습니다. 현재는 조직 IT와 정보보안·개인정보보호까지 함께 담당합니다.</p></div></div>
         <div class="career-layout">
-          <aside class="career-summary reveal"><strong>15년+</strong><p>한 조직에서 깊이를 쌓고, 새로운 환경에서는 빠르게 적응했습니다.</p><div class="career-signals"><div class="career-signal"><b>약 9년</b><ul class="signal-list signal-list-one"><li>한 근무지에서 쌓은 깊이</li></ul></div><div class="career-signal"><b>4가지 환경</b><ul class="signal-list"><li>그룹 IT</li><li>개발사</li><li>에이전시</li><li>비영리재단</li></ul></div><div class="career-signal"><b>역할 확장</b><ul class="signal-list role-flow"><li>운영</li><li>기획·PM</li><li>조직 IT</li><li>정보보안·개인정보보호</li></ul></div></div></aside>
+          <aside class="career-summary reveal"><p class="section-kicker">경력의 흐름</p><h3>운영에서 시작해<br>서비스 기획·PM으로</h3><p>그룹 IT, 개발사, 에이전시, 비영리 조직에서 서로 다른 실행 조건을 경험했습니다.</p><p>회사별 항목을 열면 담당 업무와 역할의 변화를 볼 수 있습니다.</p></aside>
           <div class="career-list">
             <details class="career-item"><summary><span class="period">'21.10~현재</span><span class="career-main"><span class="company-name"><a href="https://ncfoundation.or.kr/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()">(재)엔씨문화재단</a></span><span class="role">경영지원팀(멤버십팀 겸직) · 매니저</span><span class="career-badges"><span class="org-type">비영리재단</span><span class="tenure">약 5년</span></span></span><span class="plus">+</span></summary><div class="career-detail"><p>나의AAC 총괄 PM, 가치지음 멤버십 기능 추진, 재단 웹서비스 운영과 함께 서버·네트워크·업무 도구·정보보안·개인정보보호를 담당합니다.</p><p class="career-strength">서비스 의사결정부터 노트북·계정·네트워크 문제와 보안 자문까지, IT와 관련된 일이 생기면 동료들이 먼저 찾는 역할을 해왔습니다.</p><p class="career-move"><strong>합류 배경</strong>본사 평가팀에서 함께 일했던 동료가 먼저 재단에 합류한 뒤, 당시의 협업 경험을 바탕으로 나의AAC 앱 구축을 제안했습니다. 비영리 조직에서 서비스를 만드는 방식에 대한 호기심과 앱을 성공적으로 완성하고 싶다는 목표로 합류했습니다. 현재는 그 동료가 경영지원팀을 이끌고 있으며, 같은 팀에서 조직 IT와 가치지음 멤버십팀까지 역할을 넓히고 있습니다.</p><span class="tag">서비스 PM</span><span class="tag">조직 IT</span><span class="tag">정보보안</span><span class="tag">개인정보보호</span></div></details>
             <details class="career-item"><summary><span class="period">'20.12~'21.10</span><span class="career-main"><span class="company-name"><a href="https://frameout.co.kr/" target="_blank" rel="noreferrer" onclick="event.stopPropagation()">(주)프레임아웃</a></span><span class="role">Insight &amp; Planning Team · 매니저(과장)</span><span class="career-badges"><span class="org-type">디지털 에이전시</span><span class="tenure">약 1년</span></span></span><span class="plus">+</span></summary><div class="career-detail"><p>LG U+ 관련 서비스, 온라인 보험, 한살림 장보기·생활쇼핑 등 여러 고객사의 디지털 서비스에서 요구사항·정책·화면·운영 흐름을 기획했습니다.</p><p class="career-strength">서로 다른 산업의 고객·사용자·개발 조건을 짧은 시간 안에 이해하고, 화면과 정책 문서로 구체화했습니다.</p><p class="career-move"><strong>합류와 이동</strong>다양한 산업과 서비스 경험을 넓히기 위해 지원했고, 엔씨 ITS에서 쌓은 관리자·ERP 기획 경험을 인정받아 LG U+ 사업에 투입되었습니다. 이후 나의AAC 구축 제안을 받아 엔씨 문화재단으로 이동했습니다.</p><span class="tag">웹·모바일 기획</span><span class="tag">고객 협의</span><span class="tag">화면 설계</span></div></details>
@@ -551,7 +578,7 @@
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="wrap">
+      <div class="wrap"><details class="support-details"><summary>서비스를 바라보는 관점과 실행 범위</summary><div class="support-body">
         <div class="about-intro reveal">
           <p class="section-kicker">소개 · 일하는 관점</p>
           <h2 id="about-title">서비스를 만드는 것보다,<br><em>끝까지 작동하게</em> 만드는 일을 해왔습니다.</h2>
@@ -570,10 +597,7 @@
           <span>제가 계속 던지는 질문은 하나입니다.</span>
           <p>“어떻게 만들 것인가?”보다 <strong>“실제로 작동하려면 무엇이 필요한가?”</strong></p>
         </blockquote>
-      </div>
-    </section>
-
-    <section class="execution-overview" aria-label="프로젝트 실행 범위와 기대 효과">
+          <div class="execution-overview" aria-label="프로젝트 실행 범위와 기대 효과">
       <div class="wrap execution-layout">
         <div class="execution-chain reveal">
           <p class="section-kicker">실행의 연결 지점</p>
@@ -592,12 +616,15 @@
           <article><span>실행력</span><div><strong>여러 담당자가 한 기준으로 움직입니다.</strong><p>내부 조직과 협력사의 역할·일정·검수 기준을 명확히 맞춥니다.</p></div></article>
         </div>
       </div>
+    </div></div></details></div>
     </section>
+
+
 
     <section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="section-kicker">다음 프로젝트</p><h2>기획서가 실제 운영 가능한 서비스가 되는 과정,<br>함께 만들겠습니다.</h2><p>서비스 기획과 출시 준비, 기술·협력사 조율, 정보보호 조건을 함께 정리할 역할이 필요하다면 이야기 나누고 싶습니다.</p></div><div class="contact-links"><a class="btn dark" href="mailto:kksh0378@naver.com">이메일로 이야기하기</a><a class="btn line" href="#work">대표 사례 다시 보기</a></div></div></section>
   </main>
 
-  <footer><div class="wrap footer-inner"><span>© 김상화. Career Portfolio. · 테스트 v1.1</span><span>수정·검수용 페이지입니다.</span></div></footer>
+  <footer><div class="wrap footer-inner"><span>© 김상화. Career Portfolio. · 테스트 v1.2</span><span>수정·검수용 페이지입니다.</span></div></footer>
 
   <button class="back-top" type="button" aria-label="맨 위로">↑</button>
 
@@ -650,6 +677,19 @@
     const tabs=[...document.querySelectorAll('[role="tab"]')];
     function activateTab(tab,focus=true){tabs.forEach(t=>{const active=t===tab;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!active});if(focus)tab.focus()}
     tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>activateTab(tab,false));tab.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;e.preventDefault();let forward=e.key==='ArrowRight'||e.key==='ArrowDown';let n=e.key==='Home'?0:e.key==='End'?tabs.length-1:forward?(i+1)%tabs.length:(i-1+tabs.length)%tabs.length;activateTab(tabs[n])})});
+
+
+    function openCaseTarget(hash,project){
+      const tab=project&&document.getElementById('tab-'+project);
+      if(tab)activateTab(tab,false);
+      const target=document.getElementById(hash.slice(1));
+      if(!target)return;
+      let node=target;
+      while(node){if(node.tagName==='DETAILS')node.open=true;node=node.parentElement;}
+    }
+    document.querySelectorAll('a[data-project]').forEach(a=>a.addEventListener('click',()=>openCaseTarget(a.hash,a.dataset.project)));
+    function syncCaseHash(){const hash=location.hash;if(hash.startsWith('#aac-'))openCaseTarget(hash,'aac');}
+    addEventListener('hashchange',syncCaseHash);syncCaseHash();
 
     const library=document.getElementById('libraryDialog'), imageDialog=document.getElementById('imageDialog');
     const syncModal=()=>body.classList.toggle('modal-open',library.open||imageDialog.open);

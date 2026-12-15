@@ -266,6 +266,10 @@
     #vibe .vf-copy{padding:26px 30px}#vibe .vf-heading{margin-bottom:14px}#vibe .vf-intro{max-width:900px}#vibe .vf-gallery{padding:24px 30px}#vibe .vf-more{margin-top:14px}
     @media(max-width:960px){.ai-overview{grid-template-columns:1fr}.ai-methods{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ai-method{padding:20px}.ai-method h3{font-size:1.1rem}.ai-method p{font-size:.92rem}.ai-map{max-width:760px;width:100%;margin-inline:auto}}
     @media(max-width:680px){.ai-overview{gap:18px;margin-bottom:28px}.ai-map{padding:20px 16px}.ai-map-head{display:block;margin-bottom:18px}.ai-map-head h3{font-size:1.05rem}.ai-map-head>span{display:block;margin-top:5px}.ai-owner{padding:16px 12px}.ai-owner>strong{font-size:1rem}.ai-team{gap:8px}.ai-agent{padding:14px 8px}.ai-agent>strong{font-size:1.02rem}.ai-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ai-tools li{padding:12px 8px}.ai-tools strong{font-size:1rem}.ai-tools span{font-size:.87rem}.ai-support{font-size:.82rem}.ai-map figcaption{font-size:.8rem}.ai-delivery{grid-template-columns:1fr;gap:7px}.ai-delivery-arrow{transform:rotate(90deg);line-height:1}.ai-delivery>div>span{font-size:.8rem}.ai-delivery strong{font-size:.95rem}.ai-methods{grid-template-columns:1fr;gap:12px}.ai-method{padding:20px}.ai-method h3{font-size:1.12rem;margin:10px 0 8px}.ai-method p{font-size:1rem}#vibe .vf-copy{padding:22px 20px}#vibe .vf-gallery{padding:22px 20px}}
+  
+    /* v1.6: prevention perspective and authored writing */
+    .writing-card{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(220px,.7fr);gap:34px;margin-top:26px;padding:32px;border:1px solid rgba(255,255,255,.2);border-radius:22px;background:rgba(255,255,255,.07)}.writing-copy .section-kicker{font-size:.82rem;margin-bottom:15px;color:#b9d7dc}.writing-copy h3{font-size:1.5rem;line-height:1.5;margin-bottom:18px;letter-spacing:-.035em}.writing-copy blockquote{margin:0 0 15px;padding-left:17px;border-left:3px solid #9fd5d0;color:#e0efed;font-size:1.04rem;font-weight:750;line-height:1.8}.writing-copy>p:last-child{margin:0;color:#ccdae4;font-size:.95rem;line-height:1.8}.writing-response{padding-left:28px;border-left:1px solid rgba(255,255,255,.18)}.writing-response>span{font-size:.84rem;color:#c8dce7;font-weight:800}.writing-response dl{margin:13px 0}.writing-response dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:18px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.14)}.writing-response dt{font-size:.88rem;color:#d1e1ea}.writing-response dd{margin:0;font-size:1.6rem;line-height:1.3;font-weight:850;color:#b6dcd7;font-variant-numeric:tabular-nums}.writing-response small{display:block;color:#b9ccd9;font-size:.72rem;line-height:1.7}
+    @media(max-width:680px){.writing-card{grid-template-columns:1fr;gap:24px;padding:24px}.writing-copy h3{font-size:1.35rem}.writing-copy blockquote{font-size:1rem}.writing-copy>p:last-child{font-size:1rem}.writing-response{padding-left:0;padding-top:20px;border-left:0;border-top:1px solid rgba(255,255,255,.2)}.writing-response dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.writing-response dl>div{display:grid;gap:8px;justify-content:start;padding:6px 0 12px}.writing-response dd{font-size:1.5rem}.writing-response small{font-size:.8rem}}
   </style>
 </head>
 <body>
@@ -297,12 +301,12 @@
 
     <section class="summary" id="summary">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">기여</div><div><p class="section-kicker">조직에 기여할 수 있는 일</p><h2>서비스 기획과 출시를 중심으로,<br>기술·협업·정보보호를 연결합니다</h2><p class="section-copy">주된 역할은 서비스 기획과 프로젝트 관리입니다. 기술을 직접 검증한 경험과 협력사 조율, 정보보호 실무를 그 역할에 함께 활용합니다.</p></div></div>
+        <div class="section-head reveal"><div class="section-number">기여</div><div><p class="section-kicker">조직에 기여할 수 있는 일</p><h2>서비스 기획과 출시를 중심으로,<br>기술·협업·정보보호를 연결합니다</h2><p class="section-copy">주된 역할은 서비스 기획과 프로젝트 관리입니다. 기술 협업과 AI 도구 활용, 협력사 조율, 정보보호 실무를 그 역할에 함께 활용합니다.</p></div></div>
         <div class="competency-grid">
           <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">01</span><span class="competency-field">서비스 전략 · 프로젝트 관리</span></div><h3>서비스 정의부터 출시 준비까지</h3><p>문제 정의와 정책·화면·범위·일정·검수·운영까지 서비스의 전체 생애주기를 관리합니다.</p><a class="competency-evidence" href="#work" data-project="aac">사례 확인 · 나의AAC 구축·출시 총괄 ↗</a></article>
-          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">02</span><span class="competency-field">기술 이해 · 실행 검증</span></div><h3>요구사항을 직접 검증하는 기술 이해</h3><p>서비스의 데이터 흐름과 연동·운영 조건을 이해해 개발사와 요구사항을 구체화합니다. 개인 서비스에서는 AI 코딩 도구·MCP·API를 구현과 운영에 적용합니다.</p><a class="competency-evidence" href="#vibe">사례 확인 · 휴스코프 · AI·데이터·배포 적용 ↗</a></article>
+          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">02</span><span class="competency-field">기술 이해 · 실행 검증</span></div><h3>기술을 이해하고 협업 조건 구체화</h3><p>필요한 기능과 운영 조건을 개발사와 구체화하고, AI와 업무 도구를 활용해 기획안을 직접 확인합니다.</p><a class="competency-evidence" href="#vibe">활용 방식 · AI 협업과 도구 연결 ↗</a></article>
           <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">03</span><span class="competency-field">협력사 · 이해관계자 조율</span></div><h3>내부 조직과 개발사의 실행 조건 조율</h3><p>내부 조직과 외부 협력사의 역할·일정·검수 기준을 맞추고, 개발 범위와 쟁점을 관리합니다.</p><a class="competency-evidence" href="#work" data-project="aac">사례 확인 · 협력사 개발·검수 조율 ↗</a></article>
-          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">04</span><span class="competency-field">정보보안 · 개인정보보호</span></div><h3>개인정보·보안을 포함한 서비스 설계</h3><p>현재 정보보안·개인정보보호 담당자로서 개인정보 흐름, 권한, 위탁, 로그, 법적 준수 조건을 기획 단계부터 반영합니다.</p><a class="competency-evidence" href="#information-protection">현재 담당 · 정보보안·개인정보보호 업무 ↓</a></article>
+          <article class="competency-card reveal"><div class="competency-top"><span class="competency-no">04</span><span class="competency-field">정보보안 · 개인정보보호</span></div><h3>위험을 줄이는 정보보호 기준</h3><p>개인정보 처리와 권한·위탁 등 업무 조건을 검토합니다. 점검 여부와 함께 위험이 줄어든 근거를 확인하는 것을 중요하게 생각합니다.</p><a class="competency-evidence" href="#information-protection">현재 담당 · 정보보안·개인정보보호 업무 ↓</a></article>
         </div>
       </div>
     </section>
@@ -370,7 +374,7 @@
             <div class="ai-connector" aria-hidden="true"></div>
             <div class="ai-team" aria-label="AI별 역할">
               <div class="ai-agent"><span class="ai-node-label">작업 총괄</span><strong>Claude Code</strong><span>작업 구체화 · 진행 조율</span></div>
-              <div class="ai-agent"><span class="ai-node-label">구현·검토</span><strong>Codex</strong><span class="ai-security">Codex Security · 보안 점검</span></div>
+              <div class="ai-agent"><span class="ai-node-label">구현 지원·검토</span><strong>Codex</strong><span class="ai-security">Codex Security · 보안 점검 지원</span></div>
             </div>
             <p class="ai-support">ChatGPT · 요구사항 정리와 자료 검토</p>
             <div class="ai-connector" aria-hidden="true"></div>
@@ -382,7 +386,7 @@
               <li class="ai-tool-planned"><strong>Slack</strong><span>소통</span></li>
               <li class="ai-tool-planned"><strong>Jira</strong><span>작업 관리</span></li>
             </ul>
-            <div class="ai-delivery"><div><span>코드·변경 관리</span><strong>GitHub</strong></div><span class="ai-delivery-arrow" aria-hidden="true">→</span><div><span>배포·운영</span><strong>Render · GitHub Pages</strong></div></div>
+            <div class="ai-delivery"><div><span>변경 관리</span><strong>GitHub</strong></div><span class="ai-delivery-arrow" aria-hidden="true">→</span><div><span>배포·운영</span><strong>Render · GitHub Pages</strong></div></div>
             <figcaption id="ai-map-note">업무별 역할을 정리한 구성도입니다. 점선으로 표시한 도구는 MCP 연동을 확대할 영역입니다.</figcaption>
           </figure>
           <div class="ai-methods" aria-label="AI를 활용하는 업무 방식">
@@ -426,7 +430,7 @@
             <a class="vibe-thumb" href="https://kksh0379.github.io/cms_demo/" target="_blank" rel="noreferrer"><span class="vibe-cat">대표작 · 관리자 CMS</span><img src="assets/vibe/shot-cms.webp" alt="통합회원 관리 CMS 대시보드" loading="lazy"></a>
             <div class="vibe-body">
               <h3>통합회원 관리 CMS</h3>
-              <p class="v-one">회원·기부·CRM을 한 곳에서 운영하는 내부 관리자 시스템. 대시보드·권한·2차 인증·서비스별 데이터까지 담은 가장 복잡한 구현.</p>
+              <p class="v-one">회원·기부·CRM 업무를 한 곳에서 관리하도록 구성한 관리자 데모입니다. 대시보드와 권한·회원 관리 흐름을 확인할 수 있습니다.</p>
               <div class="v-tags"><span class="tag">관리자 CMS</span><span class="tag">통합회원·CRM</span><span class="tag">대시보드</span></div>
               <a class="vibe-open" href="https://kksh0379.github.io/cms_demo/" target="_blank" rel="noreferrer">화면 보기 ↗</a>
             </div>
@@ -436,7 +440,7 @@
             <a class="vibe-thumb" href="https://kksh0379.github.io/nccf_cms/projectory/reservation-pc/" target="_blank" rel="noreferrer"><span class="vibe-cat">예약</span><img src="assets/vibe/shot-reservation-pc.webp" alt="프로젝토리 활동예약 화면" loading="lazy"></a>
             <div class="vibe-body">
               <h3>예약 시스템</h3>
-              <p class="v-one">두 지역·같은 날짜 중복예약을 막는 정책을, 버튼별 검증이 아니라 예약 영역 전체 비활성 + 안내로 설계·구현.</p>
+              <p class="v-one">같은 날짜의 지역 간 중복예약을 막고, 예약할 수 없는 상태와 안내가 함께 보이도록 구성했습니다.</p>
               <div class="v-tags"><span class="tag">정책 UX</span><span class="tag">상태 공유</span><span class="tag">확인 팝업</span></div>
               <a class="vibe-open" href="https://kksh0379.github.io/nccf_cms/projectory/reservation-pc/" target="_blank" rel="noreferrer">화면 보기 ↗</a>
             </div>
@@ -456,8 +460,8 @@
             <a class="vibe-thumb" href="https://kksh0379.github.io/nccf_cms/membership/join/#membership-service" target="_blank" rel="noreferrer"><span class="vibe-cat">사용자 · 통합회원</span><img src="assets/vibe/shot-join.webp" alt="NC문화재단 통합회원 화면" loading="lazy"></a>
             <div class="vibe-body">
               <h3>NC문화재단 회원가입</h3>
-              <p class="v-one">재단·가치지음 멤버십·후원을 해시 기반 화면 전환으로 하나의 진입점에 통합한 회원 경험.</p>
-              <div class="v-tags"><span class="tag">통합 회원</span><span class="tag">해시 라우팅</span><span class="tag">반응형</span></div>
+              <p class="v-one">재단·가치지음 멤버십·후원을 하나의 진입점에서 안내하는 회원가입 데모입니다.</p>
+              <div class="v-tags"><span class="tag">통합 회원</span><span class="tag">가입 흐름</span><span class="tag">반응형</span></div>
               <a class="vibe-open" href="https://kksh0379.github.io/nccf_cms/membership/join/#membership-service" target="_blank" rel="noreferrer">화면 보기 ↗</a>
             </div>
           </article>
@@ -476,8 +480,8 @@
             <a class="vibe-thumb" href="https://kksh0379.github.io/nccf_cms/aac-recommend/" target="_blank" rel="noreferrer"><span class="vibe-cat">인터랙티브 데모</span><img src="assets/vibe/shot-aac.webp" alt="추천 로직 시뮬레이터 화면" loading="lazy"></a>
             <div class="vibe-body">
               <h3>추천 로직 시뮬레이터 <span style="font-weight:600;color:#8a959e;font-size:.72em">(AAC)</span></h3>
-              <p class="v-one">보완대체의사소통(AAC) 상징 추천 원리를 직접 조작하며 체험하는 클라이언트 연산 데모.</p>
-              <div class="v-tags"><span class="tag">시뮬레이터</span><span class="tag">클라이언트 연산</span><span class="tag">접근성</span></div>
+              <p class="v-one">보완대체의사소통(AAC) 상징 추천 원리를 직접 조작하며 체험하는 인터랙션 검증 데모.</p>
+              <div class="v-tags"><span class="tag">시뮬레이터</span><span class="tag">인터랙션 검증</span><span class="tag">접근성</span></div>
               <a class="vibe-open" href="https://kksh0379.github.io/nccf_cms/aac-recommend/" target="_blank" rel="noreferrer">화면 보기 ↗</a>
             </div>
           </article>
@@ -532,8 +536,14 @@
           <article class="cap-card reveal"><span class="cap-no">01</span><h3>판단</h3><p>무엇을 먼저 해결해야 하는지, 지금 결정할 것과 검증할 것을 구분합니다.</p></article>
           <article class="cap-card reveal"><span class="cap-no">02</span><h3>설계</h3><p>사용자 흐름뿐 아니라 정책·데이터·예외·관리자 운영까지 한 구조로 봅니다.</p></article>
           <article class="cap-card reveal"><span class="cap-no">03</span><h3>조율</h3><p>기획·개발·운영·보안·외부 협력사의 언어를 실행 가능한 기준으로 맞춥니다.</p></article>
-          <article class="cap-card reveal"><span class="cap-no">04</span><h3>운영</h3><p>출시를 끝으로 보지 않고 권한·문의·장애·개선 요청이 이어지는 조건을 준비합니다.</p></article>
+          <article class="cap-card reveal"><span class="cap-no">04</span><h3>운영</h3><p>출시 이후의 권한·문의·장애 대응을 준비합니다. 예방 조치가 실제 위험과 영향을 줄이는지 확인하는 관점을 중요하게 봅니다.</p></article>
         </div>
+
+        <article class="writing-card reveal" aria-labelledby="prevention-writing-title">
+          <div class="writing-copy"><p class="section-kicker">생각의 기록 · 리멤버 커넥트</p><h3 id="prevention-writing-title">아무 일도 없었던 성과를 평가하는 법</h3><blockquote>“평가하려면 활동 횟수보다 위험이 줄어든 근거를 봐야 한다.”</blockquote><p>필요한 예방은 지키고, 효과 없이 반복되는 절차는 줄이기 위한 업무 판단 기준을 글로 정리했습니다.</p></div>
+          <div class="writing-response"><span>글에 대한 반응</span><dl><div><dt>조회</dt><dd>4,543</dd></div><div><dt>좋아요</dt><dd>196</dd></div><div><dt>댓글</dt><dd>3</dd></div></dl><small>공유 시점 기준 · 2026.12.15</small></div>
+        </article>
+
         <details class="support-details"><summary>업무 범위와 판단 기준 자세히 보기</summary><div class="support-body"><div class="radar-card reveal">
           <div class="radar-chart">
             <svg viewBox="0 0 420 400" role="img" aria-labelledby="radarTitle radarDesc">

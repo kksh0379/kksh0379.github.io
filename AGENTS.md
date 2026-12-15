@@ -16,3 +16,8 @@
 - Do not change production files just to update a test version. Before each test release, verify the production subtree is unchanged relative to the parent commit.
 - Preserve historical entries; do not overwrite old release notes or rewrite the baseline.
 - Report the deployed version, environment, and test URL to the user after successful deployment.
+
+## Content scope (user requirement)
+- Prefer variations of existing page content: improve wording, hierarchy and placement before adding new narrative.
+- Use the manuscript to verify and refine existing claims. Do not automatically turn it into long new case studies.
+- Do not disproportionately expand 나의AAC or foreground recommendation logic design. Keep it balanced with the other existing career examples.

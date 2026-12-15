@@ -22,3 +22,4 @@
 - Use the manuscript to verify and refine existing claims. Do not automatically turn it into long new case studies.
 - Do not disproportionately expand 나의AAC or foreground recommendation logic design. Keep it balanced with the other existing career examples.
 - The 출입·자산 관리 service case demonstrates internal system/planning experience; do not present its screens as evidence of the current information-security or privacy-protection role.
+- AI section: focus on the author's requirements, role assignment and verification. Exclude unused Antigravity; keep hscope as a concise example, and distinguish planned MCP expansion from verified usage.

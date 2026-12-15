@@ -254,13 +254,25 @@
     @media(max-width:960px){.case-roles{gap:18px}.career-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.method-grid{grid-template-columns:1fr}.method-grid .cap-card{padding:26px}.method-grid .cap-card h3{margin-top:14px}}
     @media(max-width:680px){.hero h1{font-size:clamp(2.1rem,8.8vw,3rem);line-height:1.25}.hero .hero-lead{font-size:1.04rem;margin-top:24px}.case-study{padding:28px 0}.case-heading h4{font-size:1.45rem}.case-roles{grid-template-columns:1fr;padding:20px}.decision-case>summary>strong{font-size:1.08rem}.decision-facts>div{grid-template-columns:1fr;gap:8px}.decision-facts dd{font-size:1rem}.recommend-flow{grid-template-columns:1fr}.recommend-flow li{min-height:48px;font-size:.94rem}.recommend-flow li:not(:last-child):after{content:'⌄';right:auto;bottom:-13px;left:calc(50% - 7px)}.evidence-compact{padding:30px 0}.career-facts{gap:24px 18px}.career-facts strong{font-size:1.35rem}.ai-criteria>div{grid-template-columns:1fr;gap:4px}.manuscript-cover{max-width:280px;width:100%;min-height:340px;margin:auto}.about .about-intro h2{font-size:1.7rem}}
       #information-protection{scroll-margin-top:calc(var(--header) + 24px)}
+  
+    /* v1.6: concise AI workflow and role map */
+    .ai-overview{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:26px;align-items:start;margin:0 0 38px}
+    .ai-map{margin:0;padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;min-width:0}.ai-map-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:22px}.ai-map-head h3{margin:0;color:var(--navy);font-size:1.12rem;line-height:1.5}.ai-map-head>span{flex-shrink:0;font-size:.72rem;color:var(--ink-2);font-weight:750}
+    .ai-owner{display:grid;gap:5px;padding:17px 20px;border-radius:12px;background:var(--navy);color:#fff;text-align:center}.ai-node-label{font-size:.76rem;font-weight:800;letter-spacing:.01em}.ai-owner .ai-node-label{color:#b5d8dc}.ai-owner>strong{font-size:1.08rem}.ai-owner>span:last-child{font-size:.82rem;color:#d2e0e9}.ai-connector{width:1px;height:19px;margin:auto;background:#96adbf;position:relative}.ai-connector:after{content:'';position:absolute;left:-3px;bottom:0;width:7px;height:7px;border-right:1px solid #7894a8;border-bottom:1px solid #7894a8;transform:rotate(45deg)}
+    .ai-team{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ai-agent{display:grid;align-content:start;gap:5px;padding:15px 12px;border:1px solid #b7cbd9;border-radius:12px;background:#edf3f7;text-align:center;min-width:0}.ai-agent .ai-node-label{color:var(--blue)}.ai-agent>strong{font-size:1.12rem;color:var(--navy)}.ai-agent>span:last-child{font-size:.78rem;line-height:1.6;color:var(--ink-2)}.ai-agent .ai-security{margin-top:2px;font-size:.73rem!important;font-weight:750;color:var(--navy)!important}.ai-support{margin:12px 0 0;text-align:center;color:var(--ink-2);font-size:.77rem;line-height:1.6}.ai-mcp{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 14px;min-height:40px;border:1px solid #a9c9ca;border-radius:10px;background:#eaf4f2;color:#254d50}.ai-mcp strong{font-size:.98rem}.ai-mcp span{font-size:.81rem;font-weight:750}
+    .ai-tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}.ai-tools li{display:grid;gap:4px;min-width:0;padding:12px 5px;border:1px solid #becfdb;border-radius:10px;text-align:center;background:#f7f9fb}.ai-tools .ai-tool-planned{border-style:dashed;border-color:#8ba4b6}.ai-tools strong{color:var(--navy);font-size:.94rem}.ai-tools span{color:var(--ink-2);font-size:.76rem}
+    .ai-delivery{display:grid;grid-template-columns:1fr 26px 1.7fr;gap:10px;align-items:center;margin-top:18px;padding-top:17px;border-top:1px solid var(--line);text-align:center}.ai-delivery>div{display:grid;gap:5px;min-width:0}.ai-delivery>div>span{font-size:.72rem;color:var(--ink-2)}.ai-delivery strong{font-size:.86rem;line-height:1.6;color:var(--navy)}.ai-delivery-arrow{color:#718fa5}.ai-map figcaption{margin-top:16px;color:var(--ink-2);font-size:.72rem;line-height:1.7}
+    .ai-methods{display:grid;gap:14px}.ai-method{padding:24px 25px;border:1px solid var(--line);border-radius:18px;background:#f8fafc}.ai-method>span{color:var(--blue);font-size:.78rem;font-weight:850}.ai-method h3{margin:13px 0 10px;font-size:1.22rem;line-height:1.5;color:var(--navy);letter-spacing:-.025em}.ai-method p{margin:0;color:var(--ink-2);font-size:.95rem;line-height:1.8}
+    #vibe .vf-copy{padding:26px 30px}#vibe .vf-heading{margin-bottom:14px}#vibe .vf-intro{max-width:900px}#vibe .vf-gallery{padding:24px 30px}#vibe .vf-more{margin-top:14px}
+    @media(max-width:960px){.ai-overview{grid-template-columns:1fr}.ai-methods{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.ai-method{padding:20px}.ai-method h3{font-size:1.1rem}.ai-method p{font-size:.92rem}.ai-map{max-width:760px;width:100%;margin-inline:auto}}
+    @media(max-width:680px){.ai-overview{gap:18px;margin-bottom:28px}.ai-map{padding:20px 16px}.ai-map-head{display:block;margin-bottom:18px}.ai-map-head h3{font-size:1.05rem}.ai-map-head>span{display:block;margin-top:5px}.ai-owner{padding:16px 12px}.ai-owner>strong{font-size:1rem}.ai-team{gap:8px}.ai-agent{padding:14px 8px}.ai-agent>strong{font-size:1.02rem}.ai-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ai-tools li{padding:12px 8px}.ai-tools strong{font-size:1rem}.ai-tools span{font-size:.87rem}.ai-support{font-size:.82rem}.ai-map figcaption{font-size:.8rem}.ai-delivery{grid-template-columns:1fr;gap:7px}.ai-delivery-arrow{transform:rotate(90deg);line-height:1}.ai-delivery>div>span{font-size:.8rem}.ai-delivery strong{font-size:.95rem}.ai-methods{grid-template-columns:1fr;gap:12px}.ai-method{padding:20px}.ai-method h3{font-size:1.12rem;margin:10px 0 8px}.ai-method p{font-size:1rem}#vibe .vf-copy{padding:22px 20px}#vibe .vf-gallery{padding:22px 20px}}
   </style>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a><div class="progress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="처음으로"><span class="brand-mark">KS</span><span>김상화<small>서비스 기획 · 프로젝트 리드 · 테스트 v1.5</small></span></a>
+      <a class="brand" href="#top" aria-label="처음으로"><span class="brand-mark">KS</span><span>김상화<small>서비스 기획 · 프로젝트 리드 · 테스트 v1.6</small></span></a>
       <nav class="nav" aria-label="주요 메뉴">
         <a href="#work">대표 사례</a><a href="#vibe">AI 활용</a><a href="#proof">검증 자료</a><a href="#fit">일하는 방식</a><a href="#career">경력</a><a href="#contact">연락</a>
       </nav>
@@ -348,35 +360,45 @@
 
     <section class="vibe" id="vibe">
       <div class="wrap">
-        <div class="section-head reveal"><div class="section-number">AI 활용</div><div><p class="section-kicker">새로운 기술을 실제 서비스에 적용한 경험</p><h2>서비스 PM의 실행 범위를 넓히는<br>AI·MCP·API 활용 경험</h2><p class="section-copy">개인 서비스 휴스코프에서 Claude API·MCP·외부 API·배포 환경을 직접 연결했습니다. 기존 서비스 기획·운영 경험에 AI의 입력·출력, 검수와 호출 비용·오류 대응을 더하며 기술 협업에 필요한 이해를 넓히고 있습니다.</p></div></div>
+        <div class="section-head reveal"><div class="section-number">AI 활용</div><div><p class="section-kicker">서비스 PM의 실행 범위를 넓히는 AI 활용</p><h2>AI와 업무 도구를 연결해,<br>기획을 실행으로 이어갑니다</h2><p class="section-copy">요구사항과 검수 기준을 정하고, Claude Code·Codex에 역할을 나눠 작업합니다. MCP로 업무 도구를 연결하며, 구현 결과와 보안 점검·배포 상태를 확인해 개선합니다.</p></div></div>
+
+
+        <div class="ai-overview">
+          <figure class="ai-map reveal" aria-labelledby="ai-map-title" aria-describedby="ai-map-note">
+            <div class="ai-map-head"><h3 id="ai-map-title">역할을 나누고, 도구를 연결하는 방식</h3><span>AI 협업 구성</span></div>
+            <div class="ai-owner"><span class="ai-node-label">나의 역할 · 김상화</span><strong>목표·요구사항·검수 기준</strong><span>결과 검토와 최종 판단 · 피드백</span></div>
+            <div class="ai-connector" aria-hidden="true"></div>
+            <div class="ai-team" aria-label="AI별 역할">
+              <div class="ai-agent"><span class="ai-node-label">작업 총괄</span><strong>Claude Code</strong><span>작업 구체화 · 진행 조율</span></div>
+              <div class="ai-agent"><span class="ai-node-label">구현·검토</span><strong>Codex</strong><span class="ai-security">Codex Security · 보안 점검</span></div>
+            </div>
+            <p class="ai-support">ChatGPT · 요구사항 정리와 자료 검토</p>
+            <div class="ai-connector" aria-hidden="true"></div>
+            <div class="ai-mcp"><strong>MCP</strong><span>AI와 업무 도구의 연결</span></div>
+            <div class="ai-connector" aria-hidden="true"></div>
+            <ul class="ai-tools" aria-label="전문 업무 도구">
+              <li><strong>Figma</strong><span>디자인</span></li>
+              <li class="ai-tool-planned"><strong>GA4</strong><span>분석</span></li>
+              <li class="ai-tool-planned"><strong>Slack</strong><span>소통</span></li>
+              <li class="ai-tool-planned"><strong>Jira</strong><span>작업 관리</span></li>
+            </ul>
+            <div class="ai-delivery"><div><span>코드·변경 관리</span><strong>GitHub</strong></div><span class="ai-delivery-arrow" aria-hidden="true">→</span><div><span>배포·운영</span><strong>Render · GitHub Pages</strong></div></div>
+            <figcaption id="ai-map-note">업무별 역할을 정리한 구성도입니다. 점선으로 표시한 도구는 MCP 연동을 확대할 영역입니다.</figcaption>
+          </figure>
+          <div class="ai-methods" aria-label="AI를 활용하는 업무 방식">
+            <article class="ai-method reveal"><span>01 · 작업 구체화</span><h3>무엇을 만들고 확인할지 먼저</h3><p>아이디어를 요구사항·예외 조건·검수 기준으로 정리해 AI가 수행할 작업을 구체화합니다.</p></article>
+            <article class="ai-method reveal"><span>02 · 역할 분담과 연결</span><h3>작업에 맞는 AI와 도구 선택</h3><p>구현·검토의 역할을 나누고, 디자인·분석·협업 도구를 작업 흐름에 연결합니다.</p></article>
+            <article class="ai-method reveal"><span>03 · 결과 확인과 개선</span><h3>직접 확인하고 다음 수정으로</h3><p>구현 화면과 보안 점검 결과를 검토하고, 수정·배포 이력을 남기며 개선합니다.</p></article>
+          </div>
+        </div>
 
         <article class="vibe-feature reveal" aria-labelledby="hscope-title">
           <div class="vf-copy">
             <div class="vf-heading">
-              <div><span class="vf-badge">개인 프로젝트 · AI 활용과 기술 학습의 실전 적용</span><h3 id="hscope-title">휴 스코프 <span class="vf-en">hscope</span></h3></div>
-              <div class="vf-actions">
-                <a class="btn dark" href="https://hscope.onrender.com/" target="_blank" rel="noreferrer">서비스 열기</a>
-                <a class="btn line" href="https://hscope.onrender.com/intro" target="_blank" rel="noreferrer">서비스 소개</a>
-              </div>
+              <div><span class="vf-badge">활용 사례 · 개인 서비스</span><h3 id="hscope-title">휴 스코프 <span class="vf-en">hscope</span></h3></div>
+              <div class="vf-actions"><a class="btn dark" href="https://hscope.onrender.com/" target="_blank" rel="noreferrer">서비스 열기</a><a class="btn line" href="https://hscope.onrender.com/intro" target="_blank" rel="noreferrer">서비스 소개</a></div>
             </div>
-            <p class="vf-tagline">개인적인 필요를 서비스로 만들며, 기획부터 기술 연동·운영까지 경험했습니다.</p>
-            <p class="vf-intro">일상과 업무에 필요한 정보를 찾고 정리하는 시간을 줄이려고 만들었습니다. 서비스 PM의 관점에서 정책·화면·데이터 흐름을 설계하고, Claude Code와 ChatGPT를 활용해 구현·검증·개선을 이어갔습니다. 뉴스·행사·맛집·재무세무·스크랩을 직접 사용하면서 기술 연동과 배포, 성능과 비용까지 다루고 있습니다.</p>
-            <div class="vf-practice" aria-label="휴 스코프에서 적용한 기술과 PM 역량">
-              <article><span class="vf-practice-no">01 · 작업 범위와 실행 연결</span><h4>기획·코드·배포를 한 작업 흐름으로</h4><p>GitHub·Render MCP를 개발 작업에 활용하고, AI 코딩 도구와 저장소·배포 환경을 연결했습니다. 요구사항을 작업 단위로 구체화하고 변경 결과를 확인하며 개선을 이어갑니다.</p><p class="vf-value">기술 협업에 필요한 구조와 실행 조건을 이해합니다.</p></article>
-              <article><span class="vf-practice-no">02 · Claude API와 검수 기준</span><h4>행사 추천의 대상과 응답 형식을 제한</h4><p>Anthropic API를 기사 요약·보안 분류·동향 리포트·행사 추천에 연결했습니다.</p><dl class="ai-criteria"><div><dt>입력 범위</dt><dd>수집된 행사 데이터를 추천 대상으로 제공</dd></div><div><dt>출력 조건</dt><dd>정해진 응답 형식으로 결과를 받도록 설계</dd></div><div><dt>검수 기준</dt><dd>추천 결과가 수집된 행사 범위에 속하는지 확인</dd></div></dl><p class="vf-value">AI에 맡길 작업과 사람이 확인할 조건을 함께 정합니다.</p></article>
-              <article><span class="vf-practice-no">03 · 데이터 출처와 서비스 흐름</span><h4>필요한 데이터를 서비스 흐름으로 통합</h4><p>RSS·웹 수집과 카카오 로컬·한국은행 ECOS·OpenDART API를 활용했습니다. 위치·경제지표·공시 정보를 검색·읽기·저장 흐름에 연결합니다.</p><p class="vf-value">데이터 출처와 연동 방식을 기능 설계에 반영합니다.</p></article>
-              <article><span class="vf-practice-no">04 · 실사용과 운영 개선</span><h4>사용 중 드러나는 문제까지 개선</h4><p>Python·Flask 서비스를 Render에 배포하고 외부 PostgreSQL로 데이터를 저장합니다. 캐시·백그라운드 처리·중복 호출 제한을 적용하고, 실패 시 기본 화면을 유지하는 흐름과 테스트를 반영했습니다.</p><p class="vf-value">속도·호출 비용·오류 대응을 함께 고려합니다.</p></article>
-            </div>
-            <details class="vf-stack">
-              <summary>개발 도구와 서비스 연동 구조 보기</summary>
-              <dl>
-                <div><dt>개발·운영 도구</dt><dd>Claude Code · ChatGPT / GitHub·Render MCP — 기획 구체화, 코드 작업, 배포·운영 흐름에 활용</dd></div>
-                <div><dt>서비스 AI</dt><dd>Anthropic Claude Messages API — 요약·분류·리포트·행사 추천. 기능별 입력과 응답 형식, 호출 조건을 분리</dd></div>
-                <div><dt>데이터 연동</dt><dd>Google News RSS · 웹 수집 / 카카오 로컬 · 한국은행 ECOS · OpenDART API — 소식·위치·지표·공시</dd></div>
-                <div><dt>서버·저장·배포</dt><dd>Python · Flask · Gunicorn / PostgreSQL / GitHub · Render — 서버 실행, 데이터 저장, 버전 관리와 배포</dd></div>
-                <div><dt>운영 설계</dt><dd>주기적 수집, 캐시와 백그라운드 갱신, 중복 AI 호출 제한, 오류 시 기본 기능 유지. 점심 추천은 생성형 AI 없이 조건 기반으로 처리</dd></div>
-              </dl>
-            </details>
+            <p class="vf-intro">필요한 정보를 수집·읽기·정리하는 개인 서비스입니다. 정책·화면·데이터 흐름을 설계하고, AI 도구와 외부 API를 활용해 구현·배포·개선을 이어가고 있습니다.</p>
           </div>
           <div class="vf-gallery">
             <div class="vf-gallery-head"><strong>실제 서비스 화면</strong><p>화면을 누르면 크게 볼 수 있습니다.</p></div>
@@ -394,7 +416,7 @@
                 <figcaption><strong>월간 보안 리포트</strong><span>주요 이슈·확인사항과 연결된 근거 확인하기</span></figcaption>
               </figure>
             </div>
-            <p class="vf-more">행사 캘린더·큐레이션, 주변 맛집, 재무세무(beta), 스크랩 등 전체 기능은 <a href="https://hscope.onrender.com/intro" target="_blank" rel="noreferrer">서비스 소개</a>에서 볼 수 있습니다. 개인이 제작·운영하는 비공식 서비스입니다.</p>
+            <p class="vf-more">개인이 제작·운영하는 비공식 서비스입니다.</p>
           </div>
         </article>
 
@@ -598,7 +620,7 @@
     <section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="section-kicker">다음 프로젝트</p><h2>기획서가 실제 운영 가능한 서비스가 되는 과정,<br>함께 만들겠습니다.</h2><p>서비스 기획과 출시 준비, 기술·협력사 조율, 정보보호 조건을 함께 정리할 역할이 필요하다면 이야기 나누고 싶습니다.</p></div><div class="contact-links"><a class="btn dark" href="mailto:kksh0378@naver.com">이메일로 이야기하기</a><a class="btn line" href="#work">대표 사례 다시 보기</a></div></div></section>
   </main>
 
-  <footer><div class="wrap footer-inner"><span>© 김상화. Career Portfolio. · 테스트 v1.5</span><span>수정·검수용 페이지입니다.</span></div></footer>
+  <footer><div class="wrap footer-inner"><span>© 김상화. Career Portfolio. · 테스트 v1.6</span><span>수정·검수용 페이지입니다.</span></div></footer>
 
   <button class="back-top" type="button" aria-label="맨 위로">↑</button>
 

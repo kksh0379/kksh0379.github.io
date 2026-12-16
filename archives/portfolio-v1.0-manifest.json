@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "archived_at": "2026-12-16",
+  "source_commit": "ccebc57d6cf583cf33dd7272248bc743a5ee3f20",
+  "source_path": "portfolio/",
+  "tree_sha": "7ad4cd6a7d50aeb6bc01e17ba016bd1019cc0854",
+  "archive_path": "archives/portfolio-v1.0/",
+  "promoted_version": "2.7",
+  "restore": "Restore the archived portfolio subtree to portfolio/, then update versions.json and CHANGELOG.md."
+}

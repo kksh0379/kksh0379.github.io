@@ -6,5 +6,10 @@
   "tree_sha": "7ad4cd6a7d50aeb6bc01e17ba016bd1019cc0854",
   "archive_path": "archives/portfolio-v1.0/",
   "promoted_version": "2.7",
-  "restore": "Restore the archived portfolio subtree to portfolio/, then update versions.json and CHANGELOG.md."
+  "restore": "Restore the archived portfolio subtree to portfolio/, then update versions.json and CHANGELOG.md.",
+  "search_visibility": {
+    "updated_at": "2026-12-23",
+    "change": "Served archive HTML now carries noindex,nofollow,noarchive. Original v1.0 bytes remain in source_commit and tree_sha above.",
+    "original_snapshot_unchanged": true
+  }
 }

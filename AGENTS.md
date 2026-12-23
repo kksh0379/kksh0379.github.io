@@ -26,3 +26,8 @@
 - Public copy must reflect a service PM's requirements, coordination and review responsibilities; avoid unnecessary developer-level implementation claims. Use the author's prevention perspective without inventing measured business results, and label social engagement separately.
 - Copy style: avoid unnecessary self-labels (such as 나의 역할 · 김상화), repeated abstract claims about 기준/연결/구조, and text explaining the page itself. Prefer plain Korean that states the actual task. Preserve factual dates, roles and evidence.
 - Current NC문화재단 role: describe hands-on work plus project coordination as 플레잉 매니저, while retaining the actual 매니저 title. Future desired role: 팀장/리더 as a 플레잉 코치. Do not imply the author already holds a formal team-lead position.
+
+## Search visibility (user requirement)
+- Keep the branding site accessible by direct URL and printed QR codes, but excluded from search results.
+- Preserve noindex on production, test, root/legacy redirects and served archives in future releases and promotions. Do not strip production noindex when promoting test content.
+- Do not add robots.txt crawl blocks that prevent search engines from reading noindex. Preserve original archive snapshots in Git history when changing served search metadata.
